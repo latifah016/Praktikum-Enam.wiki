@@ -1,8 +1,8 @@
 ### Welcome to the Praktikum-Enam wiki!
 
 **1. Latihan 1**
-
-file:///D:/TWL/Praktikum6/IMG_20200614_094424.JPG
+<br><br><br>
+![Latihan1](![](file:///D:/TWL/Praktikum6/IMG_20200614_094424.JPG))
 
 - Kode Program
 `<html>
@@ -86,9 +86,9 @@ file:///D:/TWL/Praktikum6/IMG_20200614_094424.JPG
 `
 
 2. Latihan Dua
+<br><br><br>
 
-
-file:///D:/TWL/Praktikum6/IMG_20200614_094510.JPG
+![latihan2](file:///D:/TWL/Praktikum6/IMG_20200614_094510.JPG)
 
 - Kode Program Latihan2.html
 
