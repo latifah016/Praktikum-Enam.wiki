@@ -1,8 +1,7 @@
 ### Welcome to the Praktikum-Enam wiki!
 
 **1. Latihan 1**
-<br><br><br>
-![Latihan1](![](file:///D:/TWL/Praktikum6/IMG_20200614_094424.JPG))
+<br><br>![latihan1](https://github.com/latifah016/Praktikum-Enam/blob/master/IMG_20200614_094424.JPG)
 
 - Kode Program
 `<html>
@@ -84,13 +83,15 @@
 
 	</table>
 `
+- tampilan Latihan1
+* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/13.PNG)
+* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/14.PNG)
 
 2. Latihan Dua
-<br><br><br>
+<br><br>
+![latihan2](https://github.com/latifah016/Praktikum-Enam/blob/master/IMG_20200614_094510.JPG)
 
-![latihan2](file:///D:/TWL/Praktikum6/IMG_20200614_094510.JPG)
-
-- Kode Program Latihan2.html
+- Kode Program Latihan2
 
 `<html>
 <head><title></title></title></head>
