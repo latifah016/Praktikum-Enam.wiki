@@ -175,10 +175,15 @@
 <br> <br>
 * ![](https://github.com/latifah016/Praktikum-Enam/blob/master/08.PNG)
 <br>
-* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/09.PNG)
+
+*  ![](https://github.com/latifah016/Praktikum-Enam/blob/master/09.PNG)
 <br>
-* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/10.PNG)
+
+*  ![](https://github.com/latifah016/Praktikum-Enam/blob/master/10.PNG)
 <br>
-* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/11.PNG)
+
+*  ![](https://github.com/latifah016/Praktikum-Enam/blob/master/11.PNG)
 <br>
-* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/12.PNG)
+
+
+*  ![](https://github.com/latifah016/Praktikum-Enam/blob/master/12.PNG)
