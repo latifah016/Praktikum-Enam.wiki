@@ -2,7 +2,7 @@
 
 **1. Latihan 1**
 
-file:///D:/TWL/Praktikum6/latihan1.html
+file:///D:/TWL/Praktikum6/IMG_20200614_094424.JPG
 
 - Kode Program
 `<html>
@@ -85,9 +85,10 @@ file:///D:/TWL/Praktikum6/latihan1.html
 	</table>
 `
 
-- tampilan dari program latihan1
-
 2. Latihan Dua
+
+
+file:///D:/TWL/Praktikum6/IMG_20200614_094510.JPG
 
 - Kode Program Latihan2.html
 
