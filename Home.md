@@ -61,7 +61,9 @@
 
 - Kode program data.php
 
-`<?php?>
+![](https://github.com/latifah016/Praktikum-Enam/blob/master/03.PNG)
+`
+<?php?>
 	<br><br>
 	<table width='500' height='150' border='1' >
 	<tr>
@@ -80,13 +82,15 @@
 		<td><b>PROGRAM STUDI</b></td>
 		<td>Sistem Informasi</td>
 	</tr>
-
 	</table>
 `
+<br><br>
 - tampilan Latihan1
+<br>
 * ![](https://github.com/latifah016/Praktikum-Enam/blob/master/13.PNG)
 * ![](https://github.com/latifah016/Praktikum-Enam/blob/master/14.PNG)
 
+<br><br>
 2. Latihan Dua
 <br><br>
 ![latihan2](https://github.com/latifah016/Praktikum-Enam/blob/master/IMG_20200614_094510.JPG)
@@ -125,7 +129,7 @@
 </html>` 
 
 - Kode program mhs.php
-
+![](https://github.com/latifah016/Praktikum-Enam/blob/master/06.PNG)
 
 `<?php?>
 	<br><br>
@@ -157,8 +161,24 @@
 
 	</table>
 `
+<br><br>
+- tampilan latihan2
+* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/15.PNG)
+* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/16.PNG)
 
+<br><br>
 3. Program PHP bisa di jalankan, jika di jalan kan pada XAMPP. Berikut Langkah Langkahnya :
 * Copy latihan1.html, latihan2.hmtl, data.php, dan msh.php ke folder htdoc pada xampp kemudian buat folder baru dan cocy file tadi
 * Jalankan xampp contol panel, start apache
 * buka brouser tetikan localhost/web/latihan1.html  untuk menjalankan file latihan1.html dan localhost/web/latihan2.html untuk menjalankan file latihan2
+
+<br> <br>
+* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/08.PNG)
+<br>
+* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/09.PNG)
+<br>
+* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/10.PNG)
+<br>
+* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/11.PNG)
+<br>
+* ![](https://github.com/latifah016/Praktikum-Enam/blob/master/12.PNG)
